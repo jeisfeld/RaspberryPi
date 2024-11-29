@@ -58,9 +58,9 @@ def getNewCandleMatrix(brightness):
     if month == 1:
         candleCount = 3 if date > 6 else 4
     elif month == 11:
-        candleCount = 1 if date >= 27 else 3
+        candleCount = 1
     elif month == 12:
-        candleCount = 4 if date >= 24 else 3 if date >= 17 else 2 if date >= 10 else 1 if date >= 3 else 3
+        candleCount = 4 if date >= 22 else 3 if date >= 15 else 2 if date >= 8 else 1
     else:
         candleCount = 3
 
