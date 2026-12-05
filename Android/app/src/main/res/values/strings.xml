@@ -48,6 +48,8 @@
     <string name="key_pref_dummy_setting_battery_optimizations" translatable="false">pref_dummy_setting_battery_optimizations</string>
     <string name="key_pref_dummy_shutdown_raspi" translatable="false">pref_dummy_shutdown_raspi</string>
     <string name="pref_title_dummy_setting_battery_optimizations">Configure battery optimizations</string>
+    <string name="pref_summary_battery_optimizations_exempt">This app is exempt from battery optimizations. Tap to change battery and background usage settings. If app info opens, look for Battery or App battery usage. Labels vary by device.</string>
+    <string name="pref_summary_battery_optimizations_enabled">This app is not exempt from battery optimizations. Tap to allow background usage for Bluetooth control. If app info opens, look for Battery or App battery usage. Labels vary by device.</string>
     <string name="pref_title_dummy_shutdown_raspi">Shutdown Raspberry Pi</string>
 _
     <string-array name="values_mode_lob">
